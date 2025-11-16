@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Enquiry Form</title>
+    </head>
+    <style>
+        /* Using a clean, sans-serif font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* --- Variables and General Reset --- */
+:root {
+    --primary-blue: #007bff; /* Main button and accent color */
+    --light-blue: #e9f5ff; /* Border color */
+    --text-color: #333;
+    --placeholder-color: #999;
+    --border-radius: 12px;
+    --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5; /* Light background */
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- Form Container --- */
+.enquiry-form-container {
+    background-color: #fff;
+    border-radius: var(--border-radius);
+    padding: 30px;
+    width: 100%;
+    max-width: 400px; /* Constrain the width */
+    box-shadow: var(--box-shadow);
+}
+
+/* --- Header & Close Button --- */
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.form-header h2 {
+    color: var(--primary-blue);
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #888;
+    cursor: pointer;
+    line-height: 1;
+    padding: 5px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.close-btn:hover {
+    background-color: #eee;
+}
+
+/* --- Input Group Styling --- */
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--light-blue);
+    border-radius: 5px;
+    margin-bottom: 15px;
+    padding: 0 10px;
+    transition: border-color 0.3s;
+    height: 50px; /* Standard height for inputs */
+    background-color: #fff;
+}
+
+.input-group:focus-within {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 1px var(--primary-blue);
+}
+
+.icon {
+    font-size: 1.2rem;
+    color: var(--primary-blue);
+    margin-right: 10px;
+    /* Basic alignment for the icons (emojis used in HTML) */
+    display: flex;
+    align-items: center;
+}
+
+/* --- Input & Select Elements --- */
+input, select, textarea {
+    flex-grow: 1;
+    border: none;
+    padding: 0;
+    font-size: 1rem;
+    color: var(--text-color);
+    background: none;
+    height: 100%; /* Fill the height of the input group */
+    outline: none; /* Remove default focus outline */
+}
+
+input::placeholder, textarea::placeholder {
+    color: var(--placeholder-color);
+}
+
+/* Specific styling for the textarea */
+.message-box {
+    height: 120px; /* Taller box for message */
+    padding: 10px 10px 10px 0; /* Adjust padding for textarea */
+    align-items: flex-start; /* Align icon to the top */
+    overflow: hidden; /* Ensure scrollbar is contained */
+}
+
+.message-icon {
+    margin-top: 5px; /* Adjust icon position */
+    height: auto;
+    align-self: flex-start;
+}
+
+textarea {
+    resize: vertical; /* Only allow vertical resizing */
+    height: 100%;
+    padding: 5px 0; /* Internal vertical padding for text area */
+}
+
+/* Specific styling for the select dropdown */
+.select-group {
+    /* To remove the default select arrow on some browsers for better control */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Custom dropdown arrow to match the design */
+.select-group::after {
+    content: '⌵'; /* V-shaped symbol or similar */
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: var(--primary-blue);
+    pointer-events: none; /* Ensure clicks go to the select element */
+}
+
+select {
+    /* Hide the default arrow */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    padding-right: 30px; /* Space for the custom arrow */
+}
+
+/* --- Submit Button --- */
+.submit-btn {
+    width: 100%;
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 0;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3; /* Darker shade on hover */
+}
+
+.submit-btn:active {
+    transform: scale(0.99);
+}
+    </style>
+<body>
+
+    <div class="enquiry-form-container">
+        <div class="form-header">
+            <h2>Quick Enquiry</h2>
+            <button class="close-btn" aria-label="Close form">&times;</button>
+        </div>
+
+        <form>
+            <div class="input-group">
+                <span class="icon">&#128100;</span> <input type="text" placeholder="Enter Name">
+            </div>
+
+            <div class="input-group">
+                <span class="icon">&#9993;</span> <input type="email" placeholder="Enter Email Address">
+            </div>
+
+            <div class="input-group">
+                <span class="icon">&#128222;</span> <input type="tel" placeholder="Enter Mobile Number">
+            </div>
+
+            <div class="input-group message-box">
+                <span class="icon message-icon">&#128172;</span> <textarea placeholder="Send a Message"></textarea>
+            </div>
+
+            <div class="input-group select-group">
+                <span class="icon">&#128187;</span> <select>
+                    <option value="" disabled selected>Select a Service</option>
+                    <option value="service1">Web Development</option>
+                    <option value="service2">App Development</option>
+                    <option value="service3">Digital Marketing</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Get a Quote</button>
+        </form>
+    </div>
+
+</body>
+</html>

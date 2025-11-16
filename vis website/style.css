@@ -1,0 +1,1688 @@
+/* General Setup */
+:root {
+    --vetri-green: #38a538; /* Approximate Green from logo */
+    --vetri-blue: #007bff; /* Primary Blue from Enquiry button and text */
+    --text-color: #333;
+    --light-gray: #f9f9f9;
+    --dark-blue-bg: #001f5f; /* Approximate deep blue background for footer */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Using a standard sans-serif font */
+    font-family: Arial, sans-serif; 
+}
+
+body {
+    color: var(--text-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- Header Styling (IMG0.png, IMG1.jpg, etc.) --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    border-bottom: 1px solid #eee;
+    background-color: white;
+}
+
+.logo img {
+    height: 40px; 
+    width: auto;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+nav ul a {
+    color: var(--text-color);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.btn-enquiry {
+    background-color: var(--vetri-blue);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-enquiry:hover {
+    background-color: #0056b3;
+}
+
+/* --- Hero Section (IMG1.jpg) --- */
+.hero-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 40px;
+}
+
+.hero-section .content {
+    flex: 1;
+}
+
+.hero-section h1 {
+    font-size: 44px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-section p strong {
+    font-weight: bold; /* Bolding the company name */
+}
+
+.hero-section .stats {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.hero-section .stats div span {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--vetri-blue);
+}
+
+.hero-section .stats div p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 0;
+}
+
+.btn-start {
+    background-color: var(--vetri-blue);
+    color: white;
+    padding: 12px 35px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: opacity 0.3s;
+    display: inline-block;
+}
+
+.hero-section .image-placeholder {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-section .image-placeholder img {
+    /* Set a fixed size or ensure the placeholder image is available and sized correctly */
+    min-height: 400px; 
+    background-color: #f0f0f0; 
+}
+
+.separator-line {
+    border: 0;
+    height: 1px;
+    background-color: #eee;
+    margin: 40px 10%;
+}
+
+
+/* --- Why Best Section (IMG2.jpg) --- */
+.why-best-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 50px;
+}
+
+.why-best-section .image-placeholder-woman {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 50%;
+    /* Creating the background glow/shape effect with CSS */
+    background: radial-gradient(circle at 50% 50%, rgba(56, 165, 56, 0.2), rgba(255, 255, 255, 0) 70%), 
+                radial-gradient(circle at 30% 70%, rgba(0, 123, 255, 0.2), rgba(255, 255, 255, 0) 70%);
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.why-best-section .image-placeholder-woman img {
+    /* Place the woman image inside a slightly smaller circle to achieve the effect */
+    border-radius: 50%; 
+    max-height: 450px; 
+    object-fit: cover;
+}
+
+.why-best-section .content {
+    flex: 1;
+}
+
+.why-best-section h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.blue-text {
+    color: var(--vetri-blue);
+}
+
+.best-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.best-list li {
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.best-list li i {
+    color: var(--vetri-blue);
+    background-color: #e6f0ff; /* Light blue background for icon circle */
+    padding: 8px;
+    border-radius: 50%;
+    margin-right: 15px;
+    min-width: 35px;
+    text-align: center;
+}
+
+
+/* --- Work Process Section (IMG3.jpg) --- */
+.work-process-section {
+    padding: 50px 10%;
+    text-align: center;
+    background-color: var(--light-gray); 
+}
+
+.work-process-section h3 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.work-process-section .subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 60px;
+    line-height: 1.5;
+}
+
+/* New styling for the image replacement */
+.process-image-container {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+.process-flow-image {
+    max-width: 900px; /* Adjust this value to control the size of the image */
+    width: 100%;
+    height: auto;
+    /* This styling ensures the image of the process flow is displayed */
+}
+
+/* --- Footer Section (IMG4.png) --- */
+footer {
+    background-color: var(--dark-blue-bg);
+    color: white;
+    padding: 50px 10%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-logo {
+    min-width: 200px;
+}
+
+.footer-logo img {
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+.footer-logo .company-name {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.quick-links, .contact-details, .follow-us {
+    flex: 1;
+    max-width: 250px;
+}
+
+footer h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+/* Underline style for headings */
+footer h4::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+}
+
+.quick-links ul li, .contact-details p {
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #eee;
+}
+
+.contact-details i {
+    color: var(--vetri-green);
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+.follow-us .social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.follow-us .social-icons a i {
+    font-size: 20px;
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.follow-us .social-icons a:hover i {
+    background-color: var(--vetri-green);
+}
+/* NAVBAR */
+nav {
+    width: 100%;
+    padding: 20px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo img {
+    height: 65px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+nav ul li a.active {
+    color: #0066FF;
+    border-bottom: 2px solid #0066FF;
+    padding-bottom: 5px;
+}
+
+.enquiry-btn {
+    background: #0066FF;
+    padding: 12px 28px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    padding: 100px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h1 {
+    font-size: 50px;
+    margin-bottom: 25px;
+}
+
+.about-text h1 span {
+    color: #0066FF;
+}
+
+.about-text p {
+    font-size: 20px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-img img {
+    width: 500px;
+}
+
+/* VISION + MISSION */
+.vm-section {
+    padding: 50px 80px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.vm-box {
+    width: 45%;
+    background: #D9ECFF;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.vm-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.vm-box h2 span {
+    color: #0066FF;
+}
+
+.vm-box p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #0047CB;
+    color: #fff;
+    padding: 80px 80px;
+    margin-top: 60px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-logo img {
+    height: 80px;
+}
+
+footer h3 {
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+}
+
+.contact-info p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons i {
+    font-size: 26px;
+    cursor: pointer;
+}
+/*======================================================
+  GLOBAL STYLES, VARIABLES, AND FONT IMPORT
+======================================================*/
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Global Variables (Colors) */
+:root {
+    --primary-blue: #0056FF;
+    --text-dark: #1A1A1A;
+    --background-white: #FFFFFF;
+}
+
+/* Global Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--background-white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*======================================================
+  1. HEADER STYLES
+======================================================*/
+
+.main-header {
+    background-color: var(--background-white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 10px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px; /* Adjust based on image file size */
+    vertical-align: middle;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin: 0 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 16px;
+    padding: 10px 0;
+    position: relative;
+    font-weight: 500;
+}
+
+.main-nav li.active a {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.main-nav li.active a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-blue);
+    border-radius: 2px;
+}
+
+.enquiry-btn {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.enquiry-btn:hover {
+    background-color: #0045CC;
+}
+
+/*======================================================
+  2. WEB DEV OVERVIEW STYLES (wd1.png)
+======================================================*/
+
+.web-dev-intro {
+    padding: 60px 0;
+}
+
+.intro-layout {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-image {
+    flex: 1;
+    text-align: right;
+}
+
+.intro-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.section-title {
+    color: var(--primary-blue);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #444;
+}
+
+/* Process Stages Styling */
+.process-stages {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    gap: 20px;
+}
+
+.stage {
+    flex: 1;
+    padding: 25px 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: transform 0.3s;
+    min-height: 120px; /* Ensure stages are roughly the same height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stage:hover {
+    transform: translateY(-5px);
+}
+
+.icon-box {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Specific Stage Colors (Based on wd1.png) */
+.requirement-stage {
+    background-color: #FEE7E7; /* Light Pink */
+}
+
+.design-stage {
+    background-color: #E7FEE7; /* Light Green */
+}
+
+.development-stage {
+    background-color: #E7F0FF; /* Light Blue */
+}
+
+.testing-stage {
+    background-color: #FFFEE7; /* Light Yellow */
+}
+
+.deployment-stage {
+    background-color: #E7F0FF; /* Light Blue */
+}
+
+
+/*======================================================
+  3. WEBSITE TYPES STYLES (wd2.jpg, wd3.png)
+======================================================*/
+
+.website-types {
+    padding: 40px 0;
+}
+
+.type-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.type-row:last-child {
+    margin-bottom: 0;
+}
+
+.type-text {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.type-image {
+    flex: 1;
+}
+
+.type-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.type-title {
+    color: var(--primary-blue);
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Reverse Layout for Dynamic Website Section */
+.reverse-layout {
+    flex-direction: row-reverse;
+}
+
+.reverse-layout .type-text {
+    padding-left: 20px;
+    padding-right: 0;
+}
+
+
+/*======================================================
+  4. PRICING STYLES (wd4.png)
+======================================================*/
+
+.pricing-section {
+    padding: 80px 0;
+    background-color: #F8F9FA; /* Light gray background */
+}
+
+.pricing-header {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 50px;
+}
+
+.pricing-cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.price-card {
+    flex: 1;
+    background-color: var(--background-white);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+}
+
+.plan-header {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    padding: 25px 0;
+    /* This creates the slight slant at the bottom edge of the blue header */
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.plan-header h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.plan-header .price {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.features-list {
+    list-style: none;
+    padding: 25px 30px;
+    text-align: left;
+}
+
+.features-list li {
+    padding: 8px 0;
+    font-size: 15px;
+    color: #555;
+    position: relative;
+    padding-left: 20px;
+}
+
+.features-list li::before {
+    content: '✓';
+    color: var(--primary-blue);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.book-now-btn {
+    display: block;
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 0 30px 25px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.book-now-btn:hover {
+    background-color: #0045CC;
+}
+
+
+/*======================================================
+  5. FOOTER STYLES (wd5.png)
+======================================================*/
+
+.main-footer {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    padding: 40px 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 2fr 1fr;
+    gap: 30px;
+}
+
+.footer-brand img {
+    height: 70px;
+    margin-bottom: 10px;
+    /* This filter assumes a colored/dark logo and turns it white */
+    filter: brightness(0) invert(1); 
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.footer-heading {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Links and Contact Styling */
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a, .footer-contact p {
+    color: var(--background-white);
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+/* Social Icons Styling */
+.social-icons-simple {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons-simple a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    background-color: var(--background-white);
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.social-icons-simple a:hover {
+    background-color: #DDDDDD;
+}
+
+/* Basic Mobile Responsiveness */
+@media (max-width: 768px) {
+    .header-content {
+        flex-wrap: wrap;
+    }
+    .main-nav {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+    }
+    .main-nav ul {
+        justify-content: space-around;
+        padding-bottom: 10px;
+    }
+    .enquiry-btn {
+        margin-left: auto;
+    }
+    .intro-layout, .type-row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .type-row.reverse-layout {
+        flex-direction: column;
+    }
+    .pricing-cards-container {
+        flex-direction: column;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-brand img {
+        margin: 0 auto 10px;
+    }
+    .footer-links ul {
+        padding-left: 0;
+    }
+    .social-icons-simple {
+        justify-content: center;
+    }
+}
+/*======================================================
+  GLOBAL STYLES, VARIABLES, AND FONT IMPORT
+======================================================*/
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Global Variables (Colors) */
+:root {
+    --primary-blue: #0056FF;
+    --text-dark: #1A1A1A;
+    --background-white: #FFFFFF;
+}
+
+/* Global Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--background-white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Reusable Titles and Text */
+.section-title {
+    color: var(--primary-blue);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.service-title {
+    color: var(--primary-blue);
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Reusable Layout for Service/Content Rows */
+.intro-row, .service-row {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.intro-text, .service-text {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.intro-image, .service-image {
+    flex: 1;
+    text-align: right;
+}
+
+.intro-image img, .service-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Reverse Layout (Content on Right) */
+.reverse-layout {
+    flex-direction: row-reverse;
+}
+
+.reverse-layout .service-text {
+    padding-left: 20px;
+    padding-right: 0;
+}
+
+
+/*======================================================
+  1. HEADER STYLES
+======================================================*/
+
+.main-header {
+    background-color: var(--background-white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 10px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    vertical-align: middle;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin: 0 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 16px;
+    padding: 10px 0;
+    position: relative;
+    font-weight: 500;
+}
+
+/* Active Link Styling */
+.main-nav li.active a {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.main-nav li.active a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-blue);
+    border-radius: 2px;
+}
+
+.enquiry-btn {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.enquiry-btn:hover {
+    background-color: #0045CC;
+}
+
+/*======================================================
+  2. SOFTWARE DEVELOPMENT OVERVIEW (sd1.jpg)
+======================================================*/
+
+.sd-overview {
+    padding-top: 20px;
+}
+
+
+/*======================================================
+  3. APP DEVELOPMENT TYPES (sd1.jpg, sd2.png)
+======================================================*/
+
+.sd-app-types {
+    padding: 20px 0;
+}
+
+/* Specific styling for the yellow background image in PWA section (sd2.png) */
+.yellow-bg-container {
+    text-align: center;
+    position: relative;
+}
+
+.yellow-bg-container img {
+    max-width: 80%;
+    height: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.yellow-bg-container::after {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    height: 90%;
+    background-color: #FFDD00; /* Bright Yellow */
+    z-index: 1;
+    border-radius: 5px;
+}
+
+
+/*======================================================
+  4. WEARABLE & EMBEDDED SOFTWARE (sd3.png)
+======================================================*/
+
+.sd-wearable {
+    padding-bottom: 80px;
+}
+
+
+/*======================================================
+  5. FOOTER STYLES (sd3.png)
+======================================================*/
+
+.main-footer {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    padding: 40px 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 2fr 1fr;
+    gap: 30px;
+}
+
+.footer-brand img {
+    height: 70px;
+    margin-bottom: 10px;
+    /* This filter ensures the logo appears white on the blue background */
+    filter: brightness(0) invert(1); 
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.footer-heading {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a, .footer-contact p {
+    color: var(--background-white);
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.social-icons-simple {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons-simple a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    background-color: var(--background-white);
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.social-icons-simple a:hover {
+    background-color: #DDDDDD;
+}
+
+
+/* Basic Mobile Responsiveness */
+@media (max-width: 768px) {
+    .intro-row, .service-row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .intro-text, .service-text {
+        padding: 0;
+    }
+    .intro-image, .service-image {
+        order: -1;
+        margin-bottom: 20px;
+    }
+    .reverse-layout {
+        flex-direction: column; /* Overriding row-reverse for mobile */
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .social-icons-simple {
+        justify-content: center;
+    }
+}
+/*======================================================
+  GLOBAL STYLES, VARIABLES, AND FONT IMPORT
+======================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Global Variables (Colors) */
+:root {
+    --primary-blue: #0056FF;
+    --text-dark: #1A1A1A;
+    --background-white: #FFFFFF;
+    --light-blue-bg: #F0F6FF; /* For pricing card background */
+}
+
+/* Global Reset and Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: var(--background-white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Reusable Titles and Text */
+.section-title, .pricing-header {
+    color: var(--primary-blue);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.service-title {
+    color: var(--primary-blue);
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Reusable Layout for Service/Content Rows */
+.intro-row, .service-row {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.intro-text, .service-text {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.intro-image, .service-image {
+    flex: 1;
+    text-align: right;
+}
+
+.intro-image img, .service-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Reverse Layout (Content on Right) */
+.reverse-layout {
+    flex-direction: row-reverse;
+}
+
+.reverse-layout .service-text {
+    padding-left: 20px;
+    padding-right: 0;
+}
+
+/*======================================================
+  1. HEADER STYLES
+======================================================*/
+
+.main-header {
+    background-color: var(--background-white);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 10px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    vertical-align: middle;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin: 0 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 16px;
+    padding: 10px 0;
+    position: relative;
+    font-weight: 500;
+}
+
+/* Active Link Styling */
+.main-nav li.active a {
+    color: var(--primary-blue);
+    font-weight: 600;
+}
+
+.main-nav li.active a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-blue);
+    border-radius: 2px;
+}
+
+.enquiry-btn {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.enquiry-btn:hover {
+    background-color: #0045CC;
+}
+
+/*======================================================
+  2-6. CONTENT SECTIONS (dm1-dm5)
+======================================================*/
+
+.dm-overview-seo, .dm-social-content, .dm-strategy-analytics, .dm-email-video, .dm-ad-grant {
+    padding-bottom: 20px;
+}
+
+.dm-overview-seo {
+    padding-top: 20px;
+}
+
+/* Specific background styling for illustrations (dm3.png and dm4.jpg) */
+.analytics-bg-container {
+    /* Styles for the curved gray/white background element */
+    position: relative;
+    text-align: center;
+}
+.analytics-bg-container img {
+    position: relative;
+    z-index: 2;
+}
+.analytics-bg-container::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 80%;
+    background-color: #F8F9FA; /* Light gray/white background */
+    border-radius: 10px;
+    clip-path: ellipse(50% 50% at 50% 50%);
+    z-index: 1;
+}
+
+.video-marketing-bg-container {
+    /* Styles for the red/orange background element */
+    position: relative;
+    text-align: center;
+}
+.video-marketing-bg-container img {
+    position: relative;
+    z-index: 2;
+}
+.video-marketing-bg-container::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 80%;
+    background-color: #FFD6D6; /* Light reddish/pink background */
+    border-radius: 10px;
+    z-index: 1;
+}
+
+/*======================================================
+  7. PLANS & PRICING STYLES - FULLY CORRECTED VERSION
+======================================================*/
+
+.pricing-section {
+    padding: 80px 0;
+    background-color: #F8F9FA; /* Light gray background */
+}
+
+.pricing-header {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 50px;
+}
+
+.pricing-cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.price-card {
+    flex: 1;
+    background-color: var(--background-white);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.price-card:hover {
+    transform: translateY(-5px);
+}
+
+.plan-header {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    padding: 25px 0;
+    /* This creates the slight slant at the bottom edge of the blue header */
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.plan-header h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.plan-header .price {
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.features-list {
+    list-style: none;
+    padding: 25px 30px;
+    text-align: left;
+}
+
+.features-list li {
+    padding: 8px 0;
+    font-size: 15px;
+    color: #555;
+    position: relative;
+    padding-left: 20px;
+}
+
+.features-list li::before {
+    content: '✓';
+    color: var(--primary-blue);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.book-now-btn {
+    display: block;
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 0 30px 25px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.book-now-btn:hover {
+    background-color: #0045CC;
+}
+/*======================================================
+  8. FOOTER STYLES (dm7.png)
+======================================================*/
+
+.main-footer {
+    background-color: var(--primary-blue);
+    color: var(--background-white);
+    padding: 40px 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 2fr 1fr;
+    gap: 30px;
+}
+
+.footer-brand img {
+    height: 70px;
+    margin-bottom: 10px;
+    filter: brightness(0) invert(1); 
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.footer-heading {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links a, .footer-contact p {
+    color: var(--background-white);
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 2.2;
+}
+
+.footer-contact p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.social-icons-simple {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons-simple a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35px;
+    height: 35px;
+    background-color: var(--background-white);
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.social-icons-simple a:hover {
+    background-color: #DDDDDD;
+}
+
+
+/* Basic Mobile Responsiveness */
+@media (max-width: 768px) {
+    .header-content {
+        flex-wrap: wrap;
+    }
+    .main-nav {
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+    }
+    .main-nav ul {
+        justify-content: space-around;
+        padding-bottom: 10px;
+    }
+    .enquiry-btn {
+        margin-left: auto;
+    }
+    .intro-row, .service-row {
+        flex-direction: column;
+        text-align: center;
+    }
+    .reverse-layout {
+        flex-direction: column; 
+    }
+    .intro-image, .service-image {
+        order: -1;
+        margin-bottom: 20px;
+    }
+    .pricing-cards-container {
+        flex-direction: column;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .social-icons-simple {
+        justify-content: center;
+    }
+}
